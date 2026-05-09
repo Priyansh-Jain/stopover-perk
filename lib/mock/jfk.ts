@@ -1,0 +1,72 @@
+import type { AirportSummaryResponse } from '@/types/airport';
+
+export const jfkMockData: AirportSummaryResponse = {
+  airport: {
+    iata: 'JFK',
+    name: 'John F. Kennedy International Airport',
+    city: 'New York',
+    country: 'United States',
+  },
+  summary: {
+    overview:
+      'JFK is New York City\'s main international gateway, located in Queens about 15 miles from Midtown Manhattan. The airport has six terminals (1, 2, 4, 5, 7, 8) operated by different airlines, Terminal 4 is the largest and handles most international arrivals including Delta. The biggest pain point at JFK is transferring between terminals: there is no airside connection, so you must take the AirTrain, re-enter through security, and clear TSA screening again. The new Terminal One (replacing T1) is under construction and will eventually become a world-class facility, but for now expect some construction-related detours.',
+    quickTips: [
+      'The AirTrain is free between terminals but costs $8.50 when exiting to the subway or LIRR. It runs 24/7 and connects all terminals in a loop.',
+      'Terminal transfers require exiting security and re-screening. Allow at least 90 minutes minimum between flights in different terminals, 2 hours if during peak times.',
+      'The Centurion Lounge in T4 is one of the best in the US if you have an Amex Platinum card. It gets extremely crowded after 3 PM so arrive early.',
+      'Shake Shack in T4 is a JFK institution, expect a 15-20 minute line during meal times but it is one of the best food options in the airport.',
+      'TSA PreCheck and Global Entry make a massive difference at JFK. Standard security lines at T4 can exceed 45 minutes during afternoon international departure pushes.',
+    ],
+    food: 'Food quality varies wildly by terminal. Terminal 4 has the best options: Shake Shack, Deep Blue Sushi, Camden Food Co, and Uptown Brasserie for a sit-down meal. Terminal 5 (JetBlue) has a solid food court with Artichoke Pizza and a decent taco spot. Terminal 7 and 8 are more limited, grab food before you clear security if possible. Terminal 1 food options are sparse due to ongoing construction. For a proper restaurant experience, the TWA Hotel (connected to T5) has a retro Paris Cafe that is open to all travelers and worth the detour if you have time.',
+    rest: 'JFK is not great for sleeping. Most terminals have limited seating and armrests make lying down difficult. The TWA Hotel connected to T5 is the best option for a real bed, you can book day rooms starting around $200. Terminal 4 has the most lounge options: the Centurion Lounge, Delta Sky Club, and several Priority Pass lounges. The Air France Lounge in T1 is excellent if you have access. For budget travelers, Terminal 5 near the JetBlue gates has some carpeted areas near the windows that are popular with overnight sleepers.',
+    transit: 'The AirTrain connects JFK to Jamaica Station (for the LIRR and E/J/Z subway lines) and Howard Beach Station (for the A train). Jamaica Station is faster for Midtown Manhattan, take the LIRR to Penn Station in 25 minutes for about $11. The A train from Howard Beach is the budget option at $2.90 but takes 60-75 minutes to Midtown. Taxis to Manhattan have a flat rate of $70 plus tolls and tip. Uber/Lyft typically cost $50-90 depending on traffic and surge pricing. During rush hour (4-7 PM), the subway is often faster than driving.',
+    security: 'Security wait times at JFK are highly variable. Terminal 4 afternoon pushes (2-6 PM) can mean 30-60 minute waits in standard lanes. Terminals 7 and 8 tend to have shorter waits. TSA PreCheck is available in all terminals and typically cuts wait times to under 10 minutes. CLEAR is available in Terminals 2, 4, 5, 7, and 8 for those with membership. For international arrivals, Global Entry kiosks in T4 can save 30-60 minutes versus the standard immigration queue. CBP processing in T1 is notoriously slow, budget extra time if arriving there.',
+    visaInfo: 'Standard US visa and ESTA requirements apply. Citizens of 41 Visa Waiver Program countries can use ESTA ($21, valid for 2 years). All other nationalities need a B1/B2 or appropriate visa. For international-to-international connections where you do not leave the transit area, you still must clear US Customs and Border Protection, the US has no airside international transit. This means everyone connecting through JFK needs valid US entry authorization (visa or ESTA), even for a brief connection.',
+    bestAdvice: 'For getting into the city during a long layover, take the AirTrain to Jamaica Station and then the LIRR to Penn Station. The whole trip takes about 45 minutes door-to-door and costs roughly $20. From Penn Station you are in the heart of Midtown Manhattan with easy access to Times Square, the Empire State Building, and the subway system. Just remember to factor in 2.5-3 hours for the return trip plus security. If you have 8+ hours, you can comfortably see a chunk of Manhattan and get back with time to spare.',
+    confidence: 'high',
+  },
+  sources: [
+    {
+      id: 'jfk_r1',
+      title: 'PSA: JFK terminal transfers are NOT quick, almost missed my flight',
+      selftext: 'Had a 2-hour connection from T1 to T4 and barely made it. You have to take the AirTrain between terminals and go through full TSA screening again. There is NO airside connection. Learn from my mistake and book longer connections.',
+      url: 'https://www.reddit.com/r/flights/comments/1mno345/psa_jfk_terminal_transfers_are_not_quick_almost/',
+      score: 891,
+      subreddit: 'r/flights',
+      numComments: 203,
+      created: 1706745600,
+    },
+    {
+      id: 'jfk_r2',
+      title: 'Best way to spend a 10-hour layover at JFK?',
+      selftext: 'Landing at JFK T4 at 8 AM with a 6 PM departure. Should I go into the city or stay at the airport? I have Global Entry so getting back through should be fast. Any suggestions for a quick NYC visit?',
+      url: 'https://www.reddit.com/r/travel/comments/1pqr678/best_way_to_spend_a_10hour_layover_at_jfk/',
+      score: 256,
+      subreddit: 'r/travel',
+      numComments: 78,
+      created: 1714521600,
+    },
+    {
+      id: 'jfk_r3',
+      title: 'Honest review of JFK Terminal 4 lounges (Centurion, Sky Club, PP)',
+      selftext: 'Spent way too much time at JFK T4 this year so here is my ranking of the lounges. Centurion Lounge is great but absurdly crowded after 3 PM. Delta Sky Club at T4 is solid but nothing special. The Priority Pass options are mediocre at best...',
+      url: 'https://www.reddit.com/r/solotravel/comments/1stu901/honest_review_of_jfk_terminal_4_lounges_centurion/',
+      score: 432,
+      subreddit: 'r/solotravel',
+      numComments: 95,
+      created: 1722384000,
+    },
+    {
+      id: 'jfk_r4',
+      title: 'JFK to Manhattan: AirTrain + LIRR is the move, stop taking cabs',
+      selftext: 'Cannot believe how many people still take $80 cabs from JFK. AirTrain to Jamaica, LIRR to Penn Station. 45 minutes, ~$20. Done. The A train works too if you are on a tight budget but it takes over an hour.',
+      url: 'https://www.reddit.com/r/travel/comments/1vwx234/jfk_to_manhattan_airtrain_lirr_is_the_move_stop/',
+      score: 1247,
+      subreddit: 'r/travel',
+      numComments: 341,
+      created: 1730332800,
+    },
+  ],
+  cachedAt: '2025-02-01T14:00:00Z',
+  isMock: true,
+};

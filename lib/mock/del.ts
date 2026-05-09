@@ -1,0 +1,72 @@
+import type { AirportSummaryResponse } from '@/types/airport';
+
+export const delMockData: AirportSummaryResponse = {
+  airport: {
+    iata: 'DEL',
+    name: 'Indira Gandhi International Airport',
+    city: 'New Delhi',
+    country: 'India',
+  },
+  summary: {
+    overview:
+      'Indira Gandhi International Airport is the primary gateway to northern India and one of the busiest airports in Asia. Terminal 3 (T3) handles all international flights and most full-service domestic carriers, while T1 serves budget domestic airlines. T3 is a massive, modern terminal with plenty of amenities, though it can feel overwhelming during peak hours (typically 1-5 AM for international departures). The airport has significantly improved over the past decade with better signage, cleaner facilities, and faster immigration processing.',
+    quickTips: [
+      'Free WiFi is available for 45 minutes, register with your phone number at the Tata Docomo portal, or use the iFlySmart app for extended access.',
+      'Food and drinks inside T3 are marked up 2-3x street prices. A bottle of water is around 60-80 INR; budget accordingly or fill up at water fountains past security.',
+      'Currency exchange rates at the airport are notoriously bad. Withdraw from ATMs near arrivals instead, SBI and HDFC machines give fair rates with lower fees.',
+      'Indian transit visas are NOT available on arrival. If you need to leave the terminal during a layover, you must arrange an e-Visa or regular visa in advance.',
+      'The Airport Express Metro Line (Orange Line) connects T3 directly to New Delhi Railway Station in about 20 minutes for just 60 INR, by far the best way into the city.',
+    ],
+    food: 'T3 has a solid food court on the upper level past security with options ranging from McDonald\'s and Burger King to Indian chains like Haldiram\'s and Punjab Grill. For something more upscale, Kheer in the duty-free area serves excellent Indian desserts. If you want a proper sit-down meal, The Beer Cafe and Nirvana are decent options. The "Food Plaza" near Gate 15 tends to be less crowded. Pro tip: Haldiram\'s offers the best value-for-money Indian food in the terminal, their thali is filling and reasonably priced at around 400-500 INR.',
+    rest: 'For sleeping during long layovers, the Holiday Inn Express is connected to T3 via a walkway and offers day rooms (book in advance, around 4000-5000 INR for a few hours). Inside the terminal, the Eaton Smart Lounge near Gate 16 has recliners. If you are flying business or have Priority Pass, the ITC Green Lounge and Plaza Premium Lounge both offer quiet rest areas with reclining seats. Budget travelers often sleep near Gates 14-16 where there are rows of seats without fixed armrests.',
+    transit: 'Terminal transfers between T1 and T3 require a free shuttle bus that runs every 20-30 minutes, allow at least 90 minutes for the connection. Within T3, distances between gates can be significant; it is a 15-minute walk from immigration to the far gates. The Airport Express Metro runs from 5 AM to 11 PM and reaches Connaught Place in 25 minutes. Pre-paid taxi booths outside arrivals offer fixed rates to avoid haggling, expect about 400-600 INR to central Delhi. Uber and Ola are both available but surge pricing is common during early morning hours.',
+    security: 'Security at DEL is thorough but has gotten faster with added lanes. You will need your boarding pass stamped at each security checkpoint, do not lose the stamped tags they attach to your hand luggage. Laptops and large electronics must be removed from bags. Lines at T3 international departures can be long between midnight and 3 AM. Allow at least 2.5-3 hours before international departures during peak season (October-March). Emigration counters have gotten significantly faster since the e-gate rollout for Indian passport holders.',
+    visaInfo: 'India does not offer visa-on-arrival for most nationalities. However, citizens of 160+ countries can apply for an Indian e-Visa online at least 4 days before travel. For airside transit (not leaving the terminal), most nationalities do NOT need a visa if you have a confirmed onward ticket within 24 hours. However, if you want to leave the airport during a layover to explore Delhi, you need a valid visa. The e-Tourist visa (30-day) is the easiest option and costs $25-80 depending on nationality.',
+    bestAdvice: 'If you have a layover longer than 6 hours and have a valid visa, take the Airport Express Metro to Aerocity (just one stop, 5 minutes). Aerocity is a modern hospitality district right next to the airport with dozens of restaurants, malls, and hotels. You can get a great meal at much better prices than the terminal, freshen up at a day-use hotel, or just enjoy being out of the airport. It is completely safe, walkable, and you can be back at your gate within 30 minutes.',
+    confidence: 'high',
+  },
+  sources: [
+    {
+      id: 'del_r1',
+      title: '12-hour layover at DEL T3, here\'s what I learned',
+      selftext: 'Just survived a 12-hour overnight layover at Delhi T3. The Holiday Inn Express connected to the terminal was a lifesaver. Also the Airport Express metro to Aerocity is a game changer if you have a visa...',
+      url: 'https://www.reddit.com/r/travel/comments/1abc123/12hour_layover_at_del_t3_heres_what_i_learned/',
+      score: 347,
+      subreddit: 'r/travel',
+      numComments: 89,
+      created: 1704067200,
+    },
+    {
+      id: 'del_r2',
+      title: 'Tips for surviving an overnight connection at Delhi airport?',
+      selftext: 'Flying through DEL next month with a 7-hour connection arriving at 1 AM. Is it worth trying to sleep in the terminal or should I book the Holiday Inn? Also curious about lounge access options...',
+      url: 'https://www.reddit.com/r/flights/comments/1def456/tips_for_surviving_an_overnight_connection_at/',
+      score: 128,
+      subreddit: 'r/flights',
+      numComments: 54,
+      created: 1711929600,
+    },
+    {
+      id: 'del_r3',
+      title: 'Delhi airport transit without Indian visa, is it possible?',
+      selftext: 'I have a 10-hour layover at DEL but no Indian visa. Can I stay airside the whole time? What amenities are available without going through immigration? Any lounge recommendations?',
+      url: 'https://www.reddit.com/r/solotravel/comments/1ghi789/delhi_airport_transit_without_indian_visa_is_it/',
+      score: 215,
+      subreddit: 'r/solotravel',
+      numComments: 67,
+      created: 1719792000,
+    },
+    {
+      id: 'del_r4',
+      title: 'DEL Airport Express Metro is the best kept secret for layovers',
+      selftext: 'Took the metro from T3 to Connaught Place during a long layover. 60 rupees, 25 minutes, air conditioned. So much better than paying for an overpriced airport taxi. Highly recommend if you have a valid visa.',
+      url: 'https://www.reddit.com/r/travel/comments/1jkl012/del_airport_express_metro_is_the_best_kept_secret/',
+      score: 492,
+      subreddit: 'r/travel',
+      numComments: 113,
+      created: 1727740800,
+    },
+  ],
+  cachedAt: '2025-01-15T08:30:00Z',
+  isMock: true,
+};
